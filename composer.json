@@ -1,0 +1,18 @@
+{
+  "name": "thuonglethi346-hub/gpt_image_2_app",
+  "description": "GPT Image 2 official website backlink helper package.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://www.gpt-image-2.app",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Backlink\\\\": "src/"
+    }
+  },
+  "keywords": [
+    "gpt_image_2_app"
+  ]
+}
